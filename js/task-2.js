@@ -14,7 +14,7 @@ class Storage {
   }
 
   removeItem(itemToRemove) {
-    return this.#items.filter(item => item === itemToRemove);
+    return (this.#items = this.#items.filter(item => item !== itemToRemove));
   }
 }
 
